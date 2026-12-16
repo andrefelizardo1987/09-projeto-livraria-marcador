@@ -1,6 +1,6 @@
 const apiURL = "https://api-livraria.coolify.fps92.dev";
 
-async function getBooks() {
+export async function getBooks() {
   try {
     const response = await fetch(`${apiURL}/books`);
     if (!response.ok) {
@@ -17,7 +17,7 @@ async function getBooks() {
 
 //getBooks();
 
-async function getBookById(id) {
+export async function getBookById(id) {
   try {
     const response = await fetch(`${apiURL}/books/${id}`);
 
@@ -33,7 +33,7 @@ async function getBookById(id) {
 
     const data = await response.json();
 
-    console.log(data);
+    
     return data;
   } catch (error) {
     console.error(error);
@@ -41,4 +41,4 @@ async function getBookById(id) {
   }
 }
 
-getBookById(1999);
+//getBookById(1999);
