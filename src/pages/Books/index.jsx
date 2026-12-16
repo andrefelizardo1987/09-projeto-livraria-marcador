@@ -26,11 +26,13 @@ export default function Books() {
   return (
     <section>
       <h1>Livros</h1>
-      {isLoading ? ( <p>Carregado livros...</p> ):  ( 
-                     books.length == 0 && <p> Lista de livros vazia</p> )}
+      {isLoading ? (
+        <p>Carregado livros...</p>
+      ) : (
+        books.length == 0 && <p> Lista de livros vazia</p>
+      )}
 
       {errorMessage !== "" && <p> {errorMessage} </p>}
-      
 
       <ul>
         {books.map((book) => (
