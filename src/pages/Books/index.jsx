@@ -34,11 +34,7 @@ export default function Books() {
 
       {errorMessage !== "" && <p> {errorMessage} </p>}
 
-      <ul>
-        {books.map((book) => (
-          <li key={book.id}>{book.title}</li>
-        ))}
-      </ul>
+      {books.length > 0 && <Booklist books={books} />}
     </section>
   );
 }

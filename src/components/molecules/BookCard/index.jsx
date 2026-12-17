@@ -1,4 +1,4 @@
-import { <Link} from "react-router";
+import { Link} from "react-router";
 import formatDate from "../../../utils/date";
 import styles from "./book-card.module.css";
 
